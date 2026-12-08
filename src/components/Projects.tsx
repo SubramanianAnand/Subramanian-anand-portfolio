@@ -1,7 +1,6 @@
-import { ExternalLink, Star, CheckCircle2, Lightbulb, Target, TrendingUp } from 'lucide-react';
+import { ExternalLink, CheckCircle2, Lightbulb, Target, TrendingUp } from 'lucide-react';
 import { projects } from '../data';
 import { useInView } from '../hooks/useInView';
-import { Github } from '../utils/Icons';
 
 export default function Projects() {
   const { ref, inView } = useInView<HTMLDivElement>();

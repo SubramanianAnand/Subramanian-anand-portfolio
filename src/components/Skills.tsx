@@ -47,7 +47,7 @@ export default function Skills() {
             return (
               <div key={cat.category} className="glass glass-hover rounded-2xl p-6">
                 <div className="flex items-center gap-3 mb-5">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-linear-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center">
                     <Icon size={18} className="text-green-400" />
                   </div>
                   <h3 className="font-semibold text-white">{cat.category}</h3>
@@ -62,7 +62,7 @@ export default function Skills() {
                       </div>
                       <div className="h-1.5 rounded-full bg-slate-800/60 overflow-hidden">
                         <div
-                          className="h-full rounded-full bg-gradient-to-r from-green-500 to-cyan-500 transition-all duration-700 ease-out"
+                          className="h-full rounded-full bg-linear-to-r from-green-500 to-cyan-500 transition-all duration-700 ease-out"
                           style={{
                             width: inView ? `${skill.level}%` : '0%',
                             transitionDelay: '0.2s',

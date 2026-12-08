@@ -81,7 +81,7 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="glass glass-hover rounded-xl p-4 flex items-center gap-4 group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-linear-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center shrink-0">
                     <Icon size={18} className="text-green-400" />
                   </div>
                   <div className="min-w-0">
@@ -93,7 +93,7 @@ export default function Contact() {
             })}
 
             <div className="glass rounded-xl p-4 flex items-center gap-4">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-linear-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center shrink-0">
                 <MapPin size={18} className="text-green-400" />
               </div>
               <div>

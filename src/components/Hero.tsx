@@ -9,13 +9,13 @@ export default function Hero() {
       <div className="absolute inset-0 grid-bg" />
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-green-500/20 rounded-full blur-[120px] animate-pulse-slow" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-[120px] animate-pulse-slow" style={{ animationDelay: '1.5s' }} />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[150px] animate-pulse-slow" style={{ animationDelay: '0.8s' }} />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-125 h-125 bg-emerald-500/10 rounded-full blur-[150px] animate-pulse-slow" style={{ animationDelay: '0.8s' }} />
 
       <div className="relative z-10 max-w-6xl mx-auto px-6 pt-24 pb-16 text-center">
         {/* Profile photo placeholder */}
         <div className="inline-block mb-8 animate-fade-in">
           <div className="relative w-32 h-32 mx-auto">
-            <div className="absolute inset-0 rounded-full gradient-border animate-gradient bg-gradient-to-br from-green-500/20 to-cyan-500/20" />
+            <div className="absolute inset-0 rounded-full gradient-border animate-gradient bg-linear-to-br from-green-500/20 to-cyan-500/20" />
             <div className="absolute inset-1 rounded-full glass overflow-hidden flex items-center justify-center">
               <img
                 src={profileImage}
