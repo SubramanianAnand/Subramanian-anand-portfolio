@@ -4,7 +4,6 @@ import { useInView } from '../hooks/useInView';
 
 export default function Projects() {
   const { ref, inView } = useInView<HTMLDivElement>();
-  console.log("INVIEW", inView)
 
   return (
     <section id="projects" className="relative py-24 px-6">
