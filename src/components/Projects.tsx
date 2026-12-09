@@ -3,7 +3,8 @@ import { projects } from '../data';
 import { useInView } from '../hooks/useInView';
 
 export default function Projects() {
-  const { ref, inView } = useInView<HTMLDivElement>();
+  // const { ref, inView } = useInView<HTMLDivElement>();
+  const { ref } = useInView<HTMLDivElement>();
 
   return (
     <section id="projects" className="relative py-24 px-6">
