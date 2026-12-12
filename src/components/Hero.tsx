@@ -15,7 +15,6 @@ export default function Hero() {
         {/* Profile photo placeholder */}
         <div className="inline-block mb-8 animate-fade-in">
           <div className="relative w-32 h-32 mx-auto">
-            <div className="absolute inset-0 rounded-full gradient-border animate-gradient bg-linear-to-br from-green-500/20 to-cyan-500/20" />
             <div className="absolute inset-1 rounded-full glass overflow-hidden flex items-center justify-center">
               <img
                 src={profileImage}
