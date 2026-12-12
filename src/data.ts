@@ -476,7 +476,7 @@ export const projects = [
 
 export const achievements = [
   {
-    title: "Naya App",
+    title: "All in One App",
     description:
       "Architected a modular mobile application ecosystem spanning Food, Grocery, Babycare, Petstore, Kidsstore, and Provider services.",
     icon: "Layers",
