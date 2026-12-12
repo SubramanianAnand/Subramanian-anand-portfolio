@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Subramanian Anand',
   role: 'Full Stack Developer',
-  headline:     "Building scalable full-stack web & mobile applications with NextJS, React, React Native, FastAPI and real-time data platforms",
+  headline:     "Building scalable full-stack web & mobile applications with React, React Native, FastAPI and real-time data platforms",
   summary:
     'Full Stack Developer with hands-on experience across React, React Native, FastAPI, and cloud-native architectures. I bridge product vision and technical execution — designing data-driven platforms, shipping mobile apps, and engineering backend systems that scale.',
   location: "Tirunelveli, Tamil Nadu, India",
@@ -28,7 +28,7 @@ export const about = {
     "I hold a Bachelor's degree in Mechanical Engineering from Kalasalingam University. Through continuous learning and hands-on industry experience, I transitioned into software engineering and now specialize in full stack application development.",
 
   specialization:
-    "I specialize in NextJS, React, React Native, Flutter, FastAPI, PostgreSQL, and modern cloud-native architectures. My work includes modular mobile ecosystems, AI/ML dashboards, event-driven systems with Kafka, Data Mesh architecture, OpenShift deployments, and enterprise security using RBAC.",
+    "I specialize in React, React Native, Flutter, FastAPI, PostgreSQL, and modern cloud-native architectures. My work includes modular mobile ecosystems, AI/ML dashboards, event-driven systems with Kafka, Data Mesh architecture, OpenShift deployments, and enterprise security using RBAC.",
 
   motivation:
     "I enjoy solving complex engineering problems by designing scalable architectures and delivering products that create measurable business value. I enjoy working across frontend, backend, mobile, databases, and cloud infrastructure.",
